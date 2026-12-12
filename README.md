@@ -33,6 +33,20 @@ This repository was developed as a SoftUni **Full Stack Apps with AI** capstone 
 
 ---
 
+## 🖼️ Screenshots
+
+| Web home | Recipe details |
+| --- | --- |
+| ![Chefo’s Recipes home page with a Bulgarian table and links to the recipe catalog](docs/screenshots/web-home.webp) | ![Баница със сирене recipe page with preparation time, cooking time, servings, and difficulty](docs/screenshots/web-recipe.webp) |
+
+### Mobile views · Expo
+
+![Three mobile screens showing the home page, recipe catalog with category filters, and Баница със сирене recipe details](docs/screenshots/mobile-gallery.webp)
+
+[Open the Expo web demo](https://chefos-recipes-mobile.netlify.app/)
+
+---
+
 ## 🔑 Review Access
 
 Demo accounts are available for reviewer testing.
